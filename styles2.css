@@ -2,32 +2,25 @@
 p {
     color: blue;
 }
-
 #box {
     background-color: yellow;
     padding: 10px;
 }
-
 .item {
     color: green;
 }
-
 a[href*="http"] {
     color: red;
 }
-
 a:hover {
     color: orange;
 }
-
 p::first-letter {
     font-size: 25px;
 }
-
 li:nth-child(even) {
     background-color: lightblue;
 }
-
 h2::before {
     content: "★";
 }
