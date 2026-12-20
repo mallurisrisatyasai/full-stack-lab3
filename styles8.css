@@ -1,0 +1,40 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+body {
+    font-family: Arial;
+}
+
+h1 {
+    color: blue;
+    text-align: center;
+}
+
+h2 {
+    color: green;
+    font-size: 25px;
+}
+
+.p1 {
+    font-family: Arial;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.p2 {
+    text-align: center;
+    text-decoration: underline;
+    text-transform: uppercase;
+}
+
+.p3 {
+    letter-spacing: 3px;
+    word-spacing: 10px;
+}
+
+.custom {
+    font-family: 'Roboto', sans-serif;
+    color: red;
+    font-size: 20px;
+}
